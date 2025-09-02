@@ -1,0 +1,114 @@
+Day 1–2: Variables & Data Types
+    Key Concepts
+    
+    var, let, and const (scope, mutability)
+    
+    Primitive types: String, Number, Boolean, Null, Undefined, Symbol
+    
+    Reference types: Objects, Arrays, Functions
+    
+    Type conversion (implicit vs explicit)
+    
+    Practice
+    
+    Write a script to store name, age, and print a greeting.
+    
+    Experiment with let vs const vs var in loops.
+
+Day 3: Functions & Arrow Functions
+    Key Concepts
+    
+    Function declaration vs function expression
+    
+    Arrow functions (() => {})
+    
+    Default parameters
+    
+    this keyword behavior in normal vs arrow functions
+    
+    Practice
+    
+    Write a function to calculate the total of an expense array.
+    
+    Convert it to an arrow function.
+
+Day 4–5: Arrays & Objects
+    Key Concepts
+    
+    Array methods: map, filter, reduce, forEach, find
+    
+    Object destructuring
+    
+    Spread (...) and Rest (...) operators
+    
+    Shallow vs deep copy
+    
+    Practice
+    
+    Filter expenses above a certain amount.
+    
+    Sum total expenses using reduce.
+
+Day 6: DOM Manipulation
+    Key Concepts
+    
+    document.querySelector, getElementById, getElementsByClassName
+    
+    Creating & modifying elements dynamically
+    
+    Event listeners (addEventListener)
+    
+    Updating styles and classes
+    
+    Practice
+    
+    Build a simple HTML page where you can add/remove expenses dynamically.
+
+Day 7–8: Promises & Async/Await
+    Key Concepts
+    
+    Callbacks vs Promises
+    
+    .then() and .catch()
+    
+    async and await for cleaner async code
+    
+    Error handling in async functions
+    
+    Practice
+    
+    Create a function that simulates fetching expense data after 2 seconds.
+
+Day 9: Fetch API
+    Key Concepts
+    
+    Fetching data from a REST API
+    
+    Handling JSON responses
+    
+    Error handling with try...catch
+    
+    Practice
+    
+    Fetch a list of posts from https://jsonplaceholder.typicode.com/posts and display in console.
+
+Day 10–12: ES6+ Features
+    Key Concepts
+    
+    Template literals (`Hello ${name}`)
+    
+    Modules (export / import)
+    
+    Optional chaining (obj?.property)
+    
+    Nullish coalescing (??)
+    
+    Practice
+    
+    Create separate JS files (modules) for expense calculations and import them.
+
+
+
+
+RESOURCES:
+        https://javascript.info/
